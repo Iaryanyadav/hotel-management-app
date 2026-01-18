@@ -1,0 +1,98 @@
+.amenities-hero {
+  background: linear-gradient(180deg, #1e2a44, #2b3c5f);
+  color: white;
+  text-align: center;
+  padding: 80px 20px;
+}
+
+.section-tag {
+  color: #f5b042;
+  letter-spacing: 3px;
+  font-size: 14px;
+}
+
+.section-desc {
+  max-width: 600px;
+  margin: 10px auto 0;
+  color: #cbd5e1;
+}
+
+.amenities-wrapper {
+  padding: 80px 8%;
+}
+
+.amenity-row {
+  display: flex;
+  gap: 50px;
+  margin-bottom: 100px;
+  align-items: center;
+}
+
+.amenity-row.reverse {
+  flex-direction: row-reverse;
+}
+
+.amenity-row img {
+  width: 50%;
+  border-radius: 16px;
+}
+
+.amenity-content h3 {
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+
+.amenity-content p {
+  color: #555;
+  margin-bottom: 15px;
+}
+
+.amenity-content ul {
+  list-style: none;
+  padding: 0;
+}
+
+.amenity-content li {
+  margin-bottom: 8px;
+  color: #f5b042;
+}
+
+.services {
+  background: #f3f1ec;
+  padding: 80px 8%;
+  text-align: center;
+}
+
+.services-grid {
+  margin-top: 40px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 25px;
+}
+
+.service-card {
+  background: white;
+  padding: 30px 20px;
+  border-radius: 14px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+}
+
+.service-card h4 {
+  margin: 12px 0 6px;
+}
+
+.service-card p {
+  color: #666;
+  font-size: 14px;
+}
+
+@media (max-width: 900px) {
+  .amenity-row,
+  .amenity-row.reverse {
+    flex-direction: column;
+  }
+
+  .amenity-row img {
+    width: 100%;
+  }
+}
